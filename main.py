@@ -2,6 +2,11 @@ import helpers
 import data
 class TestUrbanRoutes:
 
+    def test_order_2_ice_creams(self):
+        for i in range(2):
+            # Agregar en S9
+            pass
+
     @classmethod
     def setup_class(cls):
         if helpers.is_url_reachable(data.URBAN_ROUTES_URL):
